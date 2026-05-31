@@ -29,7 +29,7 @@ export const portfolioConfig = {
   city: "San Francisco",
   bio: "I am a passionate developer dedicated to creating immersive and performant web applications. With a focus on modern tech stacks and creative interfaces, I strive to push the boundaries of what's possible on the web.",
   accentColor: "#6c63ff",
-  avatar: "/images/MRP.HEIC", // Relative to public folder
+  avatar: "/images/MRP.jpg", // Relative to public folder
   skills: {
     programming: ["Python", "Java", "Flutter", "C", "React", "R"],
     mobile: ["HTML", "CSS", "Flutter", "Xcode", "Android Studio"],
